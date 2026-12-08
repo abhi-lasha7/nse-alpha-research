@@ -1,0 +1,4 @@
+,Momentum,MeanReversion,Volume
+Momentum,1.0,-0.137,0.008
+MeanReversion,-0.137,1.0,0.589
+Volume,0.008,0.589,1.0

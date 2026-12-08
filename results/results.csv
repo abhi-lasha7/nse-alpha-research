@@ -1,0 +1,31 @@
+Signal,Style,Period,Sharpe,CAGR %,Vol % (ann),MaxDD %,"Turnover (ann, x)",IC mean,IC t-stat
+Momentum,Long-Short,Train,0.269,1.94,8.494,-20.02,24.108,0.015,2.674
+Momentum,Long-Short,Test,-0.799,-6.082,7.499,-22.117,29.147,0.0,0.012
+Momentum,Long-Short,Full,-0.089,-1.053,8.149,-24.837,25.939,0.009,2.113
+Momentum,Long-Only,Train,1.138,22.657,19.665,-35.284,29.928,0.015,2.674
+Momentum,Long-Only,Test,0.696,11.369,17.741,-27.016,31.83,0.0,0.012
+Momentum,Long-Only,Full,0.987,18.427,18.987,-35.284,30.62,0.009,2.113
+MeanReversion,Long-Short,Train,-0.692,-5.135,7.235,-35.853,83.056,0.011,2.226
+MeanReversion,Long-Short,Test,-0.529,-3.36,6.105,-17.096,82.509,0.017,2.575
+MeanReversion,Long-Short,Full,-0.637,-4.494,6.845,-44.809,82.857,0.013,3.322
+MeanReversion,Long-Only,Train,0.788,15.258,20.778,-42.686,98.308,0.011,2.226
+MeanReversion,Long-Only,Test,0.691,10.49,16.379,-22.628,98.78,0.017,2.575
+MeanReversion,Long-Only,Full,0.754,13.501,19.293,-42.686,98.48,0.013,3.322
+Volume,Long-Short,Train,-1.362,-13.788,10.482,-66.735,205.138,0.024,4.947
+Volume,Long-Short,Test,-1.119,-11.598,10.515,-38.891,208.252,0.021,3.186
+Volume,Long-Short,Full,-1.274,-12.998,10.492,-79.224,206.27,0.023,5.861
+Volume,Long-Only,Train,0.361,5.634,21.949,-47.903,196.956,0.024,4.947
+Volume,Long-Only,Test,0.035,-0.907,17.362,-27.893,196.426,0.021,3.186
+Volume,Long-Only,Full,0.258,3.207,20.399,-47.903,196.763,0.023,5.861
+Combined,Long-Short,Train,-0.808,-6.07,7.412,-39.873,113.84,0.021,4.14
+Combined,Long-Short,Test,-0.975,-7.587,7.78,-27.783,126.128,0.017,2.562
+Combined,Long-Short,Full,-0.87,-6.624,7.547,-55.271,118.307,0.02,4.819
+Combined,Long-Only,Train,0.762,14.482,20.582,-43.801,115.063,0.021,4.14
+Combined,Long-Only,Test,0.464,6.732,17.234,-27.89,128.397,0.017,2.562
+Combined,Long-Only,Full,0.663,11.602,19.43,-43.801,119.91,0.02,4.819
+Nifty 50 (index),Buy&Hold,Train,0.691,11.17,17.577,-38.44,0.0,,
+Nifty 50 (index),Buy&Hold,Test,0.826,10.807,13.537,-16.466,0.0,,
+Nifty 50 (index),Buy&Hold,Full,0.727,11.038,16.223,-38.44,0.0,,
+Equal-weight universe,Buy&Hold,Train,1.162,20.628,17.473,-36.703,0.0,,
+Equal-weight universe,Buy&Hold,Test,1.269,17.644,13.532,-16.788,0.0,,
+Equal-weight universe,Buy&Hold,Full,1.187,19.535,16.15,-36.703,0.0,,
